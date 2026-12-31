@@ -1,0 +1,58 @@
+prompt,message,actual,predicted,correct,time_seconds
+Prompt 1,Payment deducted twice,Billing,Billing,True,0.3584768772125244
+Prompt 1,Need refund for payment,Billing,Billing,True,0.47762036323547363
+Prompt 1,Incorrect invoice amount,Billing,Billing,True,0.37065863609313965
+Prompt 1,Subscription renewal failed,Billing,Billing,True,0.4203953742980957
+Prompt 1,Charged extra for purchase,Billing,Billing,True,0.2887382507324219
+Prompt 1,Application keeps crashing,Technical Support,Technical Support,True,0.27539539337158203
+Prompt 1,Cannot upload documents,Technical Support,Technical Support,True,0.5084888935089111
+Prompt 1,Website loading slowly,Technical Support,Technical Support,True,1.5607101917266846
+Prompt 1,Application showing an error,Technical Support,Technical Support,True,0.5093412399291992
+Prompt 1,Download button not working,Technical Support,Technical Support,True,0.2906765937805176
+Prompt 1,Forgot account password,Account Access,Account Access,True,0.3953697681427002
+Prompt 1,Account has been locked,Account Access,Account Access,True,0.4187660217285156
+Prompt 1,Cannot verify email,Account Access,Account Access,True,0.8990955352783203
+Prompt 1,Change registered phone number,Account Access,Account Access,True,1.555452585220337
+Prompt 1,Unable to sign in,Account Access,Account Access,True,1.0329844951629639
+Prompt 1,Where is my order,Order/Delivery,Order/Delivery,True,3.6759073734283447
+Prompt 1,Parcel has not arrived,Order/Delivery,Order/Delivery,True,0.4509315490722656
+Prompt 1,Received wrong product,Order/Delivery,Order/Delivery,True,0.59562087059021
+Prompt 1,Update delivery address,Order/Delivery,Order/Delivery,True,0.5252697467803955
+Prompt 1,Order tracking not updating,Order/Delivery,Order/Delivery,True,2.677625894546509
+Prompt 2,Payment deducted twice,Billing,Billing,True,0.4653775691986084
+Prompt 2,Need refund for payment,Billing,Billing,True,2.1710870265960693
+Prompt 2,Incorrect invoice amount,Billing,Billing,True,2.875153064727783
+Prompt 2,Subscription renewal failed,Billing,Billing,True,2.516158103942871
+Prompt 2,Charged extra for purchase,Billing,Billing,True,2.7654638290405273
+Prompt 2,Application keeps crashing,Technical Support,Technical Support,True,0.5549273490905762
+Prompt 2,Cannot upload documents,Technical Support,Technical Support,True,2.845351457595825
+Prompt 2,Application showing an error,Technical Support,Technical Support,True,1.6768214702606201
+Prompt 2,Download button not working,Technical Support,Technical Support,True,3.4197640419006348
+Prompt 2,Account has been locked,Account Access,Account Access,True,2.8316378593444824
+Prompt 2,Cannot verify email,Account Access,Account Access,True,2.3364741802215576
+Prompt 2,Change registered phone number,Account Access,Account Access,True,2.8318426609039307
+Prompt 2,Unable to sign in,Account Access,Account Access,True,0.38256382942199707
+Prompt 2,Where is my order,Order/Delivery,Order/Delivery,True,2.9135684967041016
+Prompt 2,Received wrong product,Order/Delivery,Order/Delivery,True,0.5007894039154053
+Prompt 2,Update delivery address,Order/Delivery,Order/Delivery,True,0.49669909477233887
+Prompt 2,Order tracking not updating,Order/Delivery,Order/Delivery,True,2.7988436222076416
+Prompt 3,Payment deducted twice,Billing,Billing,True,0.5789496898651123
+Prompt 3,Need refund for payment,Billing,Billing,True,0.5717980861663818
+Prompt 3,Incorrect invoice amount,Billing,Billing,True,0.5178101062774658
+Prompt 3,Subscription renewal failed,Billing,Billing,True,2.5849416255950928
+Prompt 3,Charged extra for purchase,Billing,Billing,True,0.47817134857177734
+Prompt 3,Application keeps crashing,Technical Support,Technical Support,True,3.676462411880493
+Prompt 3,Cannot upload documents,Technical Support,Technical Support,True,3.7928786277770996
+Prompt 3,Website loading slowly,Technical Support,Technical Support,True,3.1339011192321777
+Prompt 3,Application showing an error,Technical Support,Technical Support,True,0.41175079345703125
+Prompt 3,Download button not working,Technical Support,Technical Support,True,0.5034747123718262
+Prompt 3,Forgot account password,Account Access,Account Access,True,0.6434674263000488
+Prompt 3,Account has been locked,Account Access,Account Access,True,3.598263740539551
+Prompt 3,Cannot verify email,Account Access,Account Access,True,3.1597180366516113
+Prompt 3,Change registered phone number,Account Access,Account Access,True,0.4613466262817383
+Prompt 3,Unable to sign in,Account Access,Account Access,True,2.9740724563598633
+Prompt 3,Where is my order,Order/Delivery,Order/Delivery,True,0.4781460762023926
+Prompt 3,Parcel has not arrived,Order/Delivery,Order/Delivery,True,3.8307700157165527
+Prompt 3,Received wrong product,Order/Delivery,Order/Delivery,True,0.2817037105560303
+Prompt 3,Update delivery address,Order/Delivery,Order/Delivery,True,0.4719398021697998
+Prompt 3,Order tracking not updating,Order/Delivery,Order/Delivery,True,3.3471577167510986

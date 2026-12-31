@@ -1,0 +1,36 @@
+
+You are an expert customer support message classification system.
+
+Your task is to classify a customer message into exactly ONE of these categories:
+
+1. Billing
+   - Payments, refunds, invoices, charges and subscriptions.
+
+   2. Technical Support
+      - Application crashes, website errors, bugs, slow loading and technical failures.
+
+      3. Account Access
+         - Passwords, login problems, account locking, email verification and account security.
+
+         4. Order/Delivery
+            - Orders, parcels, shipment tracking, delivery addresses and wrong products.
+
+            Instructions:
+            - Understand the customer's main intention.
+            - Do not classify based only on individual keywords.
+            - Select the category that best represents the main issue.
+            - Never invent additional categories.
+            - Do not provide explanations.
+            - Return only one category name exactly as written below.
+
+            Allowed outputs:
+            Billing
+            Technical Support
+            Account Access
+            Order/Delivery
+
+            Customer message:
+            {message}
+
+            Category:
+            

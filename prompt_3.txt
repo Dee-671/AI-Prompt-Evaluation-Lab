@@ -1,0 +1,22 @@
+
+Act as an expert customer support analyst.
+
+Analyze the customer's intent, not just individual keywords.
+Choose the single best category from:
+Billing, Technical Support, Account Access, Order/Delivery.
+
+If a message mentions payment, refunds, invoices or charges,
+choose Billing.
+
+If it mentions application errors, crashes or technical failures,
+choose Technical Support.
+
+If it mentions passwords, login, verification or account security,
+choose Account Access.
+
+If it mentions parcels, purchases, tracking or delivery,
+choose Order/Delivery.
+
+Message: {message}
+
+Return exactly one category name without explanation.

@@ -1,0 +1,21 @@
+message,correct_category,difficulty
+Payment deducted twice,Billing,normal
+Need refund,Billing,normal
+Application crashing,Technical Support,normal
+Cannot upload documents,Technical Support,normal
+Forgot password,Account Access,normal
+Account locked,Account Access,normal
+Where is my order?,Order/Delivery,normal
+Parcel not delivered,Order/Delivery,normal
+Incorrect invoice,Billing,normal
+Website loading slowly,Technical Support,normal
+Cannot verify email,Account Access,normal
+Received wrong product,Order/Delivery,normal
+Charged twice,Billing,difficult
+App freezes,Technical Support,difficult
+Password changed without permission,Account Access,difficult
+Parcel marked delivered but missing,Order/Delivery,difficult
+Problem with subscription charge,Billing,difficult
+Something wrong with account,Account Access,unclear
+It is not working,Technical Support,unclear
+Help with purchase,Order/Delivery,unclear

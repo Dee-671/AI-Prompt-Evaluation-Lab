@@ -1,0 +1,11 @@
+message,actual,predicted,correct,time_seconds
+I paid yesterday but money was taken again.,Billing,Billing,True,0.4290440082550049
+The app freezes whenever I open my profile.,Technical Support,Technical Support,True,0.39477992057800293
+Someone changed my password without permission.,Account Access,Account Access,True,0.5709550380706787
+My parcel says delivered but I never received it.,Order/Delivery,Order/Delivery,True,0.9246461391448975
+I was charged after cancelling my subscription.,Billing,Billing,True,1.1176440715789795
+Something is wrong with my account.,Account Access,Account Access,True,0.38255834579467773
+It is not working properly.,Technical Support,Technical Support,True,0.7857398986816406
+I need help with my purchase.,Order/Delivery,Order/Delivery,True,0.6729722023010254
+There is a problem with the amount.,Billing,Billing,True,0.5481729507446289
+I cannot access it anymore.,Account Access,Account Access,True,1.1605770587921143

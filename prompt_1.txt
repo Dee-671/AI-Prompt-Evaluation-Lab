@@ -1,0 +1,7 @@
+
+Classify the following customer message into one category:
+Billing, Technical Support, Account Access, Order/Delivery.
+
+Message: {message}
+
+Return only the category name.
